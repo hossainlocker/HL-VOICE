@@ -1,0 +1,7 @@
+{
+  "name": "HL Voice - AI Synthesis Engine",
+  "description": "A professional AI voice synthesis platform with granular control over persona, emotion, language, and timing using neural TTS technology.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
